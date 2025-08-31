@@ -1,0 +1,8 @@
+{
+  "name": "SahayakAI - AI Teaching Assistant",
+  "description": "An application to help teachers in multi-grade classrooms by providing AI-powered tools for content generation, worksheet creation, lesson planning, and more, using pre-defined prompts for Google's Gemini model.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
